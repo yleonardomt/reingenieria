@@ -1,0 +1,11 @@
+.datos/
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+.env
+originales/
+ecoabrigo-original/
+sudoku-original/
+*.bak
+*.sqlite3

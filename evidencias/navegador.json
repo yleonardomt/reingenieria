@@ -1,0 +1,8 @@
+{
+  "inicio": 200,
+  "ecoabrigo": 200,
+  "series": 200,
+  "sudoku": 200,
+  "sudoku_movil_sin_desborde": true,
+  "errores_js": []
+}

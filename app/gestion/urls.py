@@ -1,0 +1,3 @@
+from django.urls import path
+from . import views as v
+urlpatterns=[path('',v.inicio,name='inicio'),path('ecoabrigo/',v.ecoabrigo,name='ecoabrigo'),path('ecoabrigo/pedido/',v.pedido,name='pedido'),path('ecoabrigo/<int:pk>/accion/',v.accion,name='accion'),path('ecoabrigo/entrada/',v.entrada,name='entrada'),path('ecoabrigo/<int:pk>/comprobante/',v.comprobante,name='comprobante'),path('series/',v.temporal,name='temporal'),path('sudoku/',v.partidas,name='partidas'),path('sudoku/nueva/',v.nueva,name='nueva'),path('sudoku/importar/',v.importar,name='importar'),path('sudoku/<int:pk>/',v.juego,name='juego'),path('sudoku/<int:pk>/exportar/',v.exportar,name='exportar')]
